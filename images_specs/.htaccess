@@ -1,0 +1,8 @@
+AuthName "Restricted Area" 
+AuthType Basic 
+AuthUserFile /home/pinnacle/WWW/images_specs/.htpasswd 
+AuthGroupFile /dev/null 
+require valid-user
+Options +Indexes +MultiViews +FollowSymlinks
+
+IndexOptions FancyIndexing

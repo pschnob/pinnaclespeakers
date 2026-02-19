@@ -1,0 +1,55 @@
+.hide {display: none; }
+
+.disclaimer {  font-family: verdana,arial,sans-serif; font-size: 11px; color: #000000}
+
+.disclaimerLink {  font-family: verdana,arial,sans-serif; font-size: 1px; color: #000000}
+
+.disclaimerLink:hover {  color:#000000; text-decoration: underline}
+
+.bullet {  font-family: verdana,arial,sans-serif; font-size: 11px; color: #9FB9D3}
+
+.menuBullet {  font-family: verdana,arial,sans-serif; font-size: 11px; color: #000000}
+
+.bulletSmall {  font-family: verdana,arial,sans-serif; font-size: 10px; color: #293053}
+
+.specs {  font-family: verdana,arial,sans-serif; font-size: 12px; color: #000000}
+
+.closeout { font-family: verdana,arial,sans-serif; font-size: 13px; color: #FF0000; text-decoration: none}
+
+.closeout:hover {  color:#000000; text-decoration: underline}
+
+.copy {  font-family: verdana,arial,sans-serif; font-size: 12px; color: #000000}
+
+.copyMed {  font-family: verdana,arial,sans-serif; font-size: 11px; color: #000000}
+
+.copySmall {  font-family: verdana,arial,sans-serif; font-size: 10px; color: #000000}
+
+.copyRed {  font-family: verdana,arial,sans-serif; font-size: 12px; color: #660000}
+
+.date {  font-family: verdana,arial,sans-serif; font-size: 11px; color: #666666}
+
+.link {  font-family: verdana,arial,sans-serif; font-size: 12px; color: #660000; text-decoration: none}
+
+.link:hover {  color:#000000; text-decoration: underline}
+
+.linkMed {  font-family: verdana,arial,sans-serif; font-size: 11px; color: #1B1464; text-decoration: underline}
+
+.linkMed:hover {  color:#9FB9D3; text-decoration: underline}
+
+.linkSmall {  font-family: verdana,arial,sans-serif; font-size: 10px; color: #1B1464; text-decoration: underline}
+
+.linkSmall:hover {  color:#9FB9D3; text-decoration: underline}
+
+.headline {  font-family: helvetica,arial,sans-serif; font-size: 21px; font-weight: bold; color: #000000}
+
+.headlineBlue {  font-family: helvetica,arial,sans-serif; font-size: 21px; font-weight: bold; color: #302E57}
+
+.headlineWhite {  font-family: helvetica,arial,sans-serif; font-size: 21px; font-weight: bold; color: #FFFFFF}
+
+.headlineRed {  font-family: helvetica,arial,sans-serif; font-size: 21px; font-weight: bold; color: #660000}
+
+.product {  font-family: helvetica,arial,sans-serif; font-size: 24px; font-weight: bold; color: #000000}
+
+.listItem { font-family: verdana,arial,sans-serif; font-size: 11px; color: #000066}
+
+html { -webkit-text-size-adjust: none }

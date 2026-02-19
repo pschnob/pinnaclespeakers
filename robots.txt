@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /pete/
+Disallow: /parts.html
+Disallow: /services.html
